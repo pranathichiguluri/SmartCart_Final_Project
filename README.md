@@ -146,10 +146,10 @@ check these once on your Mac:
 ![Prediction Page](screenshots/predict.png)
 
 ### Prediction Result
-![Prediction Result](screenshots/prediction%20result.png)
+![Prediction Result](screenshots/prediction_result.png)
 
 ### Prediction History
-![Prediction History](screenshots/Prediction%20History.png)
+![Prediction History](screenshots/Prediction_History.png)
 
 ### Model Information
-![Model Information](screenshots/Model%20Info.png)
+![Model Information](screenshots/Model_Info.png)
