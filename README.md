@@ -9,6 +9,7 @@ session is likely to end in a purchase. It never trains or retrains anything.
 Put the new files into your existing project folder. Do not copy the model or dataset again.
 
 ```
+```text
 SmartCart_Final_Project/
 ├── app.py
 ├── smartcart_core.py
@@ -24,9 +25,9 @@ SmartCart_Final_Project/
 ├── screenshots/
 │   ├── home.png
 │   ├── predict.png
-│   ├── prediction result.png
-│   ├── Prediction History.png
-│   └── Model Info.png
+│   ├── prediction_result.png
+│   ├── prediction_history.png
+│   └── model_info.png
 └── SmartCart_ML_Project.ipynb
 ```
 
@@ -132,3 +133,32 @@ The automated tests are listed above. Additional interactions, such as CSV expor
 | "could not be read ... different scikit-learn version" | Install the version used in the notebook: `pip install scikit-learn==1.9.0` |
 | `streamlit: command not found` | `python -m streamlit run app.py` |
 | Browser does not open | Go to http://localhost:8501 |
+
+## 8. Application Screenshots
+
+The following screenshots show the different pages and features of the SmartCart web application.
+
+### 1. Home Page
+Introduces the SmartCart application, its workflow and dataset information.
+
+![Home Page](screenshots/home.png)
+
+### 2. Prediction Page
+Allows users to enter online shopping session details to predict purchase intention.
+
+![Prediction Page](screenshots/predict.png)
+
+### 3. Prediction Result
+Displays the predicted purchase outcome, probability score and interpretation.
+
+![Prediction Result](screenshots/prediction_result.png)
+
+### 4. Prediction History
+Displays the predictions made during the current browser session.
+
+![Prediction History](screenshots/prediction_history.png)
+
+### 5. Model Information
+Displays the trained Gradient Boosting model, performance metrics and model evaluation details.
+
+![Model Information](screenshots/model_info.png)
