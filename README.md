@@ -8,7 +8,6 @@ session is likely to end in a purchase. It never trains or retrains anything.
 
 Put the new files into your existing project folder. Do not copy the model or dataset again.
 
-```
 ```text
 SmartCart_Final_Project/
 ├── app.py
