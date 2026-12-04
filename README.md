@@ -140,16 +140,16 @@ check these once on your Mac:
 ## 7. Application Screenshots
 
 ### Home Page
-![Home](screenshots/home.png)
+![Home Page](screenshots/home.png)
 
 ### Prediction Page
-![Predict](screenshots/predict.png)
+![Prediction Page](screenshots/predict.png)
 
 ### Prediction Result
-![Prediction Result](screenshots/prediction result.png)
+![Prediction Result](screenshots/prediction%20result.png)
 
 ### Prediction History
-![Prediction History](screenshots/Prediction History.png)
+![Prediction History](screenshots/Prediction%20History.png)
 
 ### Model Information
-![Model Information](screenshots/Model Info.png)
+![Model Information](screenshots/Model%20Info.png)
