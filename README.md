@@ -149,7 +149,7 @@ check these once on your Mac:
 ![Prediction Result](screenshots/prediction_result.png)
 
 ### Prediction History
-![Prediction History](screenshots/Prediction_History.png)
+![Prediction History](screenshots/prediction_history.png)
 
 ### Model Information
-![Model Information](screenshots/Model_Info.png)
+![Model Information](screenshots/model_info.png)
