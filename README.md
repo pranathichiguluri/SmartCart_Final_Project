@@ -4,28 +4,47 @@ A Streamlit app that loads your **already-trained** Gradient Boosting pipeline
 (`models/smartcart_final_pipeline.joblib`) and predicts whether an online shopping
 session is likely to end in a purchase. It never trains or retrains anything.
 
-## 1. Folder layout
 
-Put the new files into your existing project folder. Do not copy the model or dataset again.
+## 1. Project Structure
 
-```
-SmartCart_Project/
-├── app.py                      <- NEW: the screens (Streamlit)
-├── smartcart_core.py           <- NEW: loads the model, checks inputs, predicts
-├── test_smartcart_core.py      <- NEW: tests for the model integration
-├── requirements.txt            <- NEW
-├── README.md                   <- NEW
-├── .streamlit/config.toml      <- NEW: light theme with navy/blue accents
-├── smartcart_features.py       <- YOURS (required by the saved pipeline)
+```text
+SmartCart-ML-Project/
+│
+├── app.py
+├── smartcart_core.py
+├── smartcart_features.py
+├── test_smartcart_core.py
+├── requirements.txt
+├── README.md
+│
 ├── models/
-│   └── smartcart_final_pipeline.joblib   <- YOURS
-└── data/
-    └── online_shoppers_intention.csv     <- YOURS (optional; used for the Home chart.
-                                              The app also finds it in the project root.)
+│   └── smartcart_final_pipeline.joblib
+│
+├── data/
+│   └── online_shoppers_intention.csv
+│
+├── images/
+│
+├── .streamlit/
+│   └── config.toml
+│
+└── SmartCart_ML_Project.ipynb
 ```
 
-`smartcart_features.py` IS required. The saved pipeline stores a reference to the
-function `engineer_and_select` inside it, so loading fails without that file.
+### File Descriptions
+
+- `app.py` – Streamlit web application.
+- `smartcart_core.py` – Handles model loading, input validation and predictions.
+- `smartcart_features.py` – Contains the feature engineering function required by the saved ML pipeline.
+- `test_smartcart_core.py` – Automated tests for model integration.
+- `models/` – Stores the trained Machine Learning model.
+- `data/` – Contains the dataset used in the project.
+- `images/` – Stores project screenshots and visualizations.
+- `requirements.txt` – Lists the required Python libraries.
+- `SmartCart_ML_Project.ipynb` – Contains the Machine Learning implementation and experiments.
+
+**Note:** `smartcart_features.py` is required to load the saved pipeline because the pipeline references its `engineer_and_select` function.
+
 
 ## 2. Run it on your Mac (Anaconda)
 
@@ -109,15 +128,7 @@ check these once on your Mac:
 - [ ] Rename the `models` folder temporarily: the Predict page shows a friendly error, then rename it back
 - [ ] Narrow the browser window (or open on your phone via the Network URL): columns stack and stay readable
 
-## 6. Viva questions you can answer with this app
-
-- **Does the app retrain the model?** No. It only calls `joblib.load`, `predict` and `predict_proba`.
-- **Why is smartcart_features.py needed?** The saved pipeline refers to `engineer_and_select` by name.
-- **What does the percentage mean?** The model's estimated probability for this session, learned from past sessions. It is not a guarantee, and it is not the same as "confidence".
-- **Where do the metrics come from?** From the held-out test set in the notebook, not from the sessions entered in the app.
-- **Why does the final model have lower recall than the baseline?** Tuning improved precision and ROC-AUC. It flags fewer sessions, so it has fewer false alarms but misses more real buyers.
-
-## 7. Troubleshooting
+## 6. Troubleshooting
 
 | Message or problem | Fix |
 |---|---|
@@ -126,3 +137,19 @@ check these once on your Mac:
 | "could not be read ... different scikit-learn version" | Install the version used in the notebook: `pip install scikit-learn==1.9.0` |
 | `streamlit: command not found` | `python -m streamlit run app.py` |
 | Browser does not open | Go to http://localhost:8501 |
+## 7. Application Screenshots
+
+### Home Page
+![Home](screenshots/home.png)
+
+### Prediction Page
+![Predict](screenshots/predict.png)
+
+### Prediction Result
+![Prediction Result](screenshots/prediction result.png)
+
+### Prediction History
+![Prediction History](screenshots/Prediction History.png)
+
+### Model Information
+![Model Information](screenshots/Model Info.png)
